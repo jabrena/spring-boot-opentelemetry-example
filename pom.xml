@@ -16,7 +16,7 @@
 	</modules>
 
 	<properties>
-		<opentelemetry-instrumentation.version>2.25.0</opentelemetry-instrumentation.version>
+		<opentelemetry-instrumentation.version>2.26.1</opentelemetry-instrumentation.version>
 	</properties>
 
 	<dependencyManagement>
